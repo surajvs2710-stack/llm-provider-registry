@@ -1,0 +1,1 @@
+# Contributing\n\nIssues and PRs welcome. Keep it stdlib-only, add a test for behaviour changes, and never include real provider endpoints, keys, or probe output in commits, issues, or fixtures — use `.invalid` placeholders.\n

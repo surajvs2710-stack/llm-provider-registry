@@ -1,0 +1,1 @@
+# AGENTS.md\n\n- Stdlib only; no new dependencies without discussion.\n- Never commit a real registry, key, endpoint tied to an account, or probe results. Examples use `.invalid` hosts and placeholder env names.\n- Keys are read from env, sent only to that provider's base_url, never printed/logged.\n- Run `python3 -m pytest tests/ -q` before committing.\n

@@ -1,0 +1,12 @@
+{
+  "example-a": {
+    "base_url": "https://api.example-a.invalid/v1",
+    "api_key_env": "EXAMPLE_A_API_KEY",
+    "model": "example-model-1"
+  },
+  "example-b": {
+    "base_url": "https://api.example-b.invalid/v1",
+    "api_key_env": "EXAMPLE_B_API_KEY",
+    "model": "example-model-2"
+  }
+}

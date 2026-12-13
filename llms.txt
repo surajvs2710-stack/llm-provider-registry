@@ -1,0 +1,1 @@
+# llm-provider-registry\n> Stdlib-only probe for a local JSON registry of OpenAI-compatible LLM providers. Keys via env vars only; results contain no secrets. Entry point: provider_registry.py; example config: providers.example.json; design: docs/ARCHITECTURE.md.\n
